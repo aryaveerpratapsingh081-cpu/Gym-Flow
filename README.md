@@ -504,3 +504,9 @@ Follow this 5-minute flow during your lab examination:
 
 **Developed for DBMS Lab Examination • Academic Year 2025–2026**
 *GymFlow is fully connected, seeded, and verified for production demonstration.*
+## Recent Updates
+
+- Improved project documentation.
+- Updated GymFlow feature descriptions.
+- Added setup instructions.
+- Improved project structure documentation.
