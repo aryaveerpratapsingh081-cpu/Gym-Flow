@@ -510,4 +510,5 @@ Follow this 5-minute flow during your lab examination:
 - Updated GymFlow feature descriptions.
 - Added setup instructions.
 - Improved project structure documentation.
-- Co-authored-by: sid95763 <sid95763@gmail.com>
+* Contributed by Siddharth Saini (`sid95763`) — `sid95763@gmail.com`
+*
